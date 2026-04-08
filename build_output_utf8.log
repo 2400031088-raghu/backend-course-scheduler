@@ -1,0 +1,257 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.example:coursescheduler-backend >-----------------
+[INFO] Building coursescheduler-backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.3.2/maven-clean-plugin-3.3.2.pom
+Progress (1): 798 B
+Progress (1): 1.7 kB
+Progress (1): 4.4 kB
+Progress (1): 5.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.3.2/maven-clean-plugin-3.3.2.pom (5.3 kB at 8.6 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/40/maven-plugins-40.pom
+Progress (1): 773 B
+Progress (1): 1.8 kB
+Progress (1): 4.2 kB
+Progress (1): 6.6 kB
+Progress (1): 8.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/40/maven-plugins-40.pom (8.1 kB at 85 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/40/maven-parent-40.pom
+Progress (1): 727 B
+Progress (1): 1.6 kB
+Progress (1): 4.2 kB
+Progress (1): 8.7 kB
+Progress (1): 12 kB 
+Progress (1): 16 kB
+Progress (1): 21 kB
+Progress (1): 24 kB
+Progress (1): 27 kB
+Progress (1): 28 kB
+Progress (1): 30 kB
+Progress (1): 33 kB
+Progress (1): 36 kB
+Progress (1): 39 kB
+Progress (1): 41 kB
+Progress (1): 45 kB
+Progress (1): 49 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/40/maven-parent-40.pom (49 kB at 470 kB/s)
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ coursescheduler-backend ---
+[INFO] Deleting D:\raghu\full stack\fsad-project1\fsad-project\fsad-project\coursescheduler-backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ coursescheduler-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ coursescheduler-backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 17 source files with javac [debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/CourseService.java:[29,25] cannot find symbol
+  symbol:   method getTime()
+  location: variable existing of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/CourseService.java:[29,49] cannot find symbol
+  symbol:   method getTime()
+  location: variable course of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/CourseService.java:[30,25] cannot find symbol
+  symbol:   method getDays()
+  location: variable existing of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/CourseService.java:[30,67] cannot find symbol
+  symbol:   method getDays()
+  location: variable course of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/CourseService.java:[39,15] cannot find symbol
+  symbol:   method setId(java.lang.String)
+  location: variable course of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/security/UserDetailsServiceImpl.java:[26,21] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/security/UserDetailsServiceImpl.java:[27,21] cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/security/UserDetailsServiceImpl.java:[28,84] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[39,49] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.example.coursescheduler_backend.dto.RegisterRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[44,29] cannot find symbol
+  symbol:   method getName()
+  location: variable request of type com.example.coursescheduler_backend.dto.RegisterRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[45,30] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.example.coursescheduler_backend.dto.RegisterRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[46,56] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.example.coursescheduler_backend.dto.RegisterRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[47,29] cannot find symbol
+  symbol:   method getRole()
+  location: variable request of type com.example.coursescheduler_backend.dto.RegisterRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[48,13] cannot find symbol
+  symbol:   method setRegisteredCourseIds(java.util.HashSet<java.lang.Object>)
+  location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[59,68] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.example.coursescheduler_backend.dto.AuthRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[59,88] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.example.coursescheduler_backend.dto.AuthRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[66,55] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.example.coursescheduler_backend.dto.AuthRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[69,50] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[69,67] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[71,95] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[71,79] cannot find symbol
+  symbol:   method getName()
+  location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[71,62] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[26,49] cannot find symbol
+  symbol:   method getRegisteredCourseIds()
+  location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[37,68] cannot find symbol
+  symbol:   method getRegisteredCourseIds()
+  location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[39,18] cannot find symbol
+  symbol:   method getTime()
+  location: variable c of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[39,45] cannot find symbol
+  symbol:   method getTime()
+  location: variable newCourse of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[40,18] cannot find symbol
+  symbol:   method getDays()
+  location: variable c of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[40,63] cannot find symbol
+  symbol:   method getDays()
+  location: variable newCourse of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[47,17] cannot find symbol
+  symbol:   method getRegisteredCourseIds()
+  location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[51,13] cannot find symbol
+  symbol:   method getRegisteredCourseIds()
+  location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[60,13] cannot find symbol
+  symbol:   method getRegisteredCourseIds()
+  location: variable user of type com.example.coursescheduler_backend.model.User
+[INFO] 31 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.196 s
+[INFO] Finished at: 2026-04-08T07:35:14+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project coursescheduler-backend: Compilation failure: Compilation failure: 
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/CourseService.java:[29,25] cannot find symbol
+[ERROR]   symbol:   method getTime()
+[ERROR]   location: variable existing of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/CourseService.java:[29,49] cannot find symbol
+[ERROR]   symbol:   method getTime()
+[ERROR]   location: variable course of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/CourseService.java:[30,25] cannot find symbol
+[ERROR]   symbol:   method getDays()
+[ERROR]   location: variable existing of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/CourseService.java:[30,67] cannot find symbol
+[ERROR]   symbol:   method getDays()
+[ERROR]   location: variable course of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/CourseService.java:[39,15] cannot find symbol
+[ERROR]   symbol:   method setId(java.lang.String)
+[ERROR]   location: variable course of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/security/UserDetailsServiceImpl.java:[26,21] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/security/UserDetailsServiceImpl.java:[27,21] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/security/UserDetailsServiceImpl.java:[28,84] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[39,49] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.example.coursescheduler_backend.dto.RegisterRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[44,29] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable request of type com.example.coursescheduler_backend.dto.RegisterRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[45,30] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.example.coursescheduler_backend.dto.RegisterRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[46,56] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.example.coursescheduler_backend.dto.RegisterRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[47,29] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable request of type com.example.coursescheduler_backend.dto.RegisterRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[48,13] cannot find symbol
+[ERROR]   symbol:   method setRegisteredCourseIds(java.util.HashSet<java.lang.Object>)
+[ERROR]   location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[59,68] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.example.coursescheduler_backend.dto.AuthRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[59,88] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.example.coursescheduler_backend.dto.AuthRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[66,55] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.example.coursescheduler_backend.dto.AuthRequest
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[69,50] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[69,67] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[71,95] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[71,79] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/controller/AuthController.java:[71,62] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[26,49] cannot find symbol
+[ERROR]   symbol:   method getRegisteredCourseIds()
+[ERROR]   location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[37,68] cannot find symbol
+[ERROR]   symbol:   method getRegisteredCourseIds()
+[ERROR]   location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[39,18] cannot find symbol
+[ERROR]   symbol:   method getTime()
+[ERROR]   location: variable c of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[39,45] cannot find symbol
+[ERROR]   symbol:   method getTime()
+[ERROR]   location: variable newCourse of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[40,18] cannot find symbol
+[ERROR]   symbol:   method getDays()
+[ERROR]   location: variable c of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[40,63] cannot find symbol
+[ERROR]   symbol:   method getDays()
+[ERROR]   location: variable newCourse of type com.example.coursescheduler_backend.model.Course
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[47,17] cannot find symbol
+[ERROR]   symbol:   method getRegisteredCourseIds()
+[ERROR]   location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[51,13] cannot find symbol
+[ERROR]   symbol:   method getRegisteredCourseIds()
+[ERROR]   location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] /D:/raghu/full stack/fsad-project1/fsad-project/fsad-project/coursescheduler-backend/src/main/java/com/example/coursescheduler_backend/service/StudentService.java:[60,13] cannot find symbol
+[ERROR]   symbol:   method getRegisteredCourseIds()
+[ERROR]   location: variable user of type com.example.coursescheduler_backend.model.User
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
